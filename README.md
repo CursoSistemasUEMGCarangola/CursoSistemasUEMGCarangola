@@ -9,8 +9,7 @@ Aqui reunimos os sistemas e ferramentas que sustentam a vida acadêmica do curso
 - **[Sistema de Egressos](https://github.com/CursoSistemasUEMGCarangola/egressos-si-uemg)** — acompanhamento dos nossos graduados e divulgação de oportunidades: [egressos-si.vercel.app](https://egressos-si.vercel.app/)
 - **[Sistema de Gestão de Estágios](https://github.com/CursoSistemasUEMGCarangola/sge-uemg)** — gestão dos estágios dos alunos do curso.
 - **[InfoHub UEMG Carangola](https://github.com/CursoSistemasUEMGCarangola/InfoHub-UEMG-Carangola)** — hub de informações dos setores da Unidade Acadêmica: [infohub-uemgcarangola.vercel.app](https://infohub-uemgcarangola.vercel.app/)
-- **[Calendário de Provas](https://github.com/CursoSistemasUEMGCarangola/ProvasSistemas)** — calendário de provas do curso: [provas-sistemas.vercel.app](https://provas-sistemas.vercel.app/)
-- **[Calendário de TCC](https://github.com/CursoSistemasUEMGCarangola/TCC-SI)** — organização das defesas de Trabalho de Conclusão de Curso.
+- **[Calendário de Provas](https://github.com/CursoSistemasUEMGCarangola/ProvasSistemas)** — calendário e provas do curso: [provas-sistemas.vercel.app](https://provas-sistemas.vercel.app/)
 
 ## Ensino e extensão
 
